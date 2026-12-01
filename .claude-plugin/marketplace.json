@@ -1,0 +1,12 @@
+{
+  "name": "qa-bots-local",
+  "owner": { "name": "Patryk Stopczyński" },
+  "description": "Lokalny marketplace z pluginem qa-bots.",
+  "plugins": [
+    {
+      "name": "qa-bots",
+      "source": "./",
+      "description": "Zespół botów QA w Claude Code."
+    }
+  ]
+}

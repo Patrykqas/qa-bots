@@ -1,0 +1,14 @@
+{
+  "id": "2026-01-01-0900-docs-reviewer-przyklad",
+  "bot": "docs-reviewer",
+  "pipeline": null,
+  "task": "Krótki opis zadania słowami użytkownika",
+  "sources": ["inbox/specyfikacja.pdf", "JIRA-123"],
+  "status": "w toku",
+  "started_at": "2026-01-01T09:00:00+01:00",
+  "finished_at": null,
+  "artifacts": [],
+  "questions": [],
+  "summary": null,
+  "next": []
+}

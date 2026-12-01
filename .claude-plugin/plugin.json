@@ -1,0 +1,8 @@
+{
+  "name": "qa-bots",
+  "version": "0.1.0",
+  "description": "Zespół botów QA (wzorowany na Orca Bots): weryfikacja dokumentacji, plan testów, scenariusze manualne, konfiguracja i testy Playwright, testy z wybranymi skillami, triage i raporty — po polsku, z pamięcią, kolejką 'Czeka na Ciebie' i historią uruchomień.",
+  "author": { "name": "Patryk Stopczyński" },
+  "license": "MIT",
+  "keywords": ["qa", "testing", "playwright", "test-planning", "test-cases", "bots"]
+}
